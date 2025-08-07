@@ -1,0 +1,49 @@
+.comment-box {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 600px;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(red, green, blue, alpha);
+    background-color: beige;
+}
+.comment-box h2 {
+    color: blueviolet;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+
+
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group input,
+.form-group textarea {
+    width: 100px;
+    padding: 12px;
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 16px;
+
+}
+button[type="submit"]{
+    background-color: rgb(19, 17, 129);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.preview section h3 {
+    color: rosybrown;
+    margin-top: 0;
+    padding-bottom: 10px;
+
+}
+word-counter {
+    text-align: right;
+    font-size: 14px;
+    color: maroon;
+    margin-top: 5px;
+}
